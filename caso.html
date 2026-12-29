@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Exemplo: a infecção | A infecção voltou</title>
+<link rel="stylesheet" href="estatico/estilo.css">
+</head>
+<body data-pagina="caso">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="faixa"><p class="marca"><a href="index.html">A infecção voltou</a></p><p class="selo">Exercício com dados fictícios</p>
+<nav aria-label="Principal"><ul><li><a href="index.html">Início</a></li><li><a href="ssm.html">Entenda a SSM</a></li><li><a href="caso.html" aria-current="page">Exemplo: a infecção</a></li><li><a href="figura.html">Exercício</a></li><li><a href="ia.html">Tutorial de IA</a></li><li><a href="referencias.html">Referências</a></li><li><a href="sobre.html">Privacidade e acessibilidade</a></li></ul></nav></div></header>
+<main id="conteudo" tabindex="-1">
+
+<h1>Exemplo: o caso de Dona Célia</h1><p class="nota">É o caso da aula. Reveja a história e depois veja o exercício já preenchido.</p>
+<p class="abre">Dona Célia tem 63 anos, é costureira e tem um ateliê no bairro. O joelho direito dói há seis anos.</p>
+<p>Em 2 de março, ela recebe uma prótese de joelho. A cirurgia corre bem e a alta vem em dois dias. O filho, Paulo, tirou férias para cuidar dela. <strong>Sua missão: encontrar as pistas.</strong></p>
+<p class="nota">Célia, Paulo, as outras pessoas e o hospital são inventados. As datas, os tempos e as taxas também.</p>
+<h2>Duas siglas para acompanhar a história</h2>
+<ul><li><strong>CME:</strong> central de material e esterilização. É o setor que limpa e esteriliza os instrumentos.</li><li><strong>CCIH:</strong> comissão de controle de infecção hospitalar. É o grupo que acompanha e investiga as infecções.</li></ul>
+<div class="campo"><label for="pistas">Minhas pistas (opcional)</label><textarea id="pistas" data-campo="pistas" rows="3" maxlength="600"></textarea></div>
+<section class="visita" id="v1" aria-labelledby="v1-t"><h2 id="v1-t" tabindex="-1">16 de março: o primeiro antibiótico</h2>
+<blockquote>“Está saindo um líquido.”</blockquote><ul><li>Curativo: troca rápida. “É normal nesta fase.”</li><li>Consulta: antibiótico por sete dias, sem colher exame.</li><li>Registro: uma linha. “Ferida com bom aspecto.”</li></ul>
+<dl class="numeros"><div><dt>Resposta</dt><dd>Antibiótico 1</dd></div><div><dt>Tempo da consulta</dt><dd>10 minutos</dd></div><div><dt>Desfecho</dt><dd>Volta para casa. A CCIH não foi avisada</dd></div></dl>
+<details><summary>Ver a pista que se perdeu</summary><p>A técnica do curativo comentou: “É a terceira prótese com secreção neste mês.” Ninguém anotou.</p></details>
+<p class="seguir"><button type="button" class="botao" data-proximo="v2">Ir para a próxima consulta</button></p></section><section class="visita" id="v2" aria-labelledby="v2-t" data-oculto><h2 id="v2-t" tabindex="-1">30 de março: outro antibiótico</h2>
+<blockquote>“Voltou, doutor. E dói mais.”</blockquote><ul><li>Outro médico: troca o antibiótico. “Mais forte.”</li><li>Orientação: “Se piorar, volte.” Nada por escrito.</li><li>Painel: “Infecção cirúrgica: 0,8%. Meta batida!”</li></ul>
+<dl class="numeros"><div><dt>Resposta</dt><dd>Antibiótico 2</dd></div><div><dt>Tempo da consulta</dt><dd>9 minutos</dd></div><div><dt>Desfecho</dt><dd>Segunda receita. O painel segue verde</dd></div></dl>
+<details><summary>Ver a pista que se perdeu</summary><p>Na CME, um teste mostrou que uma carga podia não estar bem esterilizada. O material já tinha sido usado. O aviso ficou em um caderno.</p></details>
+<p class="seguir"><button type="button" class="botao" data-proximo="v3">Ir para a próxima consulta</button></p></section><section class="visita" id="v3" aria-labelledby="v3-t" data-oculto><h2 id="v3-t" tabindex="-1">13 de abril: o terceiro antibiótico</h2>
+<blockquote>“Mais alguém tem isso?”</blockquote><ul><li>Curativo: “Já é a sua quarta caixa de gaze.”</li><li>Consulta: repete a receita. “Alguns corpos reagem.”</li><li>Operadora: pede mais documentos para uma nova cirurgia.</li></ul>
+<dl class="numeros"><div><dt>Resposta</dt><dd>Antibiótico 3</dd></div><div><dt>Tempo da consulta</dt><dd>7 minutos</dd></div><div><dt>Desfecho</dt><dd>A consulta mais rápida das três</dd></div></dl>
+<details><summary>Ver a pista que se perdeu</summary><p>Paulo contou na sala de espera: “São cinco pessoas com o mesmo problema.”</p></details>
+<p class="seguir"><button type="button" class="botao" data-proximo="pare">Parar e pensar</button></p></section>
+<section class="visita pare" id="pare" aria-labelledby="pare-t" data-oculto><h2 id="pare-t" tabindex="-1">Pare. O que você perguntaria agora?</h2>
+<p>Três antibióticos em 28 dias, três médicos e nenhum exame da ferida. O painel mostrava 0,8% de infecção. A meta era até 1%.</p>
+<div class="campo"><label for="pergunta">Se você estivesse lá, que pergunta faria antes de agir?</label><p class="dica" id="pergunta-d">Uma pergunta só. Não existe resposta errada.</p><textarea id="pergunta" data-campo="pergunta" rows="2" maxlength="200" aria-describedby="pergunta-d pergunta-e"></textarea><p class="erro" id="pergunta-e" hidden>Escreva a sua pergunta ou escolha “Prefiro só pensar”.</p></div>
+<p class="seguir"><button type="button" class="botao" id="ver-domingo">Ver o que aconteceu em 20 de abril</button> <button type="button" class="botao claro" id="so-pensar">Prefiro só pensar</button></p></section>
+<section class="visita grave" id="v4" aria-labelledby="v4-t" data-oculto><h2 id="v4-t" tabindex="-1">20 de abril, 6h10: a volta ao hospital</h2>
+<ul><li>Dona Célia chega com febre, confusão e o joelho muito inchado.</li><li>A infecção alcançou a prótese. Ela precisa de nova cirurgia e de UTI.</li><li>Uma residente conta os casos: são seis em 50 dias, todos com material da mesma autoclave, o equipamento que esteriliza com vapor.</li></ul>
+<p><strong>A família soube do surto pela televisão.</strong> No mesmo dia, chega a vigilância sanitária. A família pede o prontuário e recebe a conta.</p>
+<p class="destaque">A infecção nunca foi um caso isolado. Ela era o aviso.</p>
+<div class="compara"><div><h3>A sua pergunta</h3><p id="minha-pergunta"></p></div><div><h3>A pergunta que ninguém fez</h3><p>“Por que esta infecção voltou?”</p></div></div>
+<h3>As pistas estavam lá</h3>
+<div class="rolagem" role="region" aria-label="Tabela de pistas" tabindex="0"><table><caption>Cada consulta foi rápida. O surto foi silencioso.</caption><thead><tr><th scope="col">Data</th><th scope="col">Consulta</th><th scope="col">Pista</th><th scope="col">Quem sabia</th></tr></thead><tbody>
+<tr><th scope="row">16 de março</th><td>10 minutos</td><td>Três próteses com secreção</td><td>Técnica do curativo</td></tr><tr><th scope="row">30 de março</th><td>9 minutos</td><td>Teste da autoclave alterado</td><td>Equipe da CME</td></tr><tr><th scope="row">13 de abril</th><td>7 minutos</td><td>Cinco pessoas com o mesmo problema</td><td>O filho</td></tr></tbody></table></div>
+<p>Cada profissional trabalhou com o que via. Por isso, a pergunta é sobre o caminho do cuidado, e não sobre a culpa de alguém.</p>
+<p class="nota">A mesma autoclave é uma pista forte, e não uma prova. Uma infecção pode ter várias causas, e só a investigação confirma (<a href="referencias.html#n-dan">Dancer et al., 2012</a>).</p>
+<h3>Por que o painel estava verde?</h3>
+<p>Ele contava só quem estava internado. Mas boa parte das infecções aparece em casa: em uma revisão de 55 estudos, foram cerca de 60%, com grande diferença entre os estudos (<a href="referencias.html#n-woe">Woelber et al., 2016</a>).</p>
+<p>Por isso, depois de uma prótese de joelho, a Anvisa pede vigilância por 90 dias (<a href="referencias.html#n-nt3">Anvisa, 2026b</a>). Quando se procura melhor, a taxa pode subir no início. Não é piora: é o problema ficando visível.</p>
+<h3>E no seu setor?</h3><p>O antibiótico não é o vilão: ele pode ser necessário, e a decisão é médica. O erro é parar nele e não procurar a origem. Mais uma sala de curativos ou uma nota oficial podem só esconder o aviso.</p>
+<p><a class="botao" href="exemplo.html">Ver o exercício pronto deste caso</a></p></section>
+</main>
+<footer class="rodape"><div class="faixa-rodape">
+<section aria-labelledby="rod-autor"><h2 id="rod-autor">Responsável pelo conteúdo</h2><p><strong>Antonio Sergio da Silva</strong></p><p>Médico (CRM-SP 76854), administrador (CRA-SP 5-000065) e estatístico (CONRE-3 11348). Doutorando em Engenharia de Produção na UFF.</p><p><a href="https://www.linkedin.com/in/ansesi-analytics" target="_blank" rel="noopener noreferrer">Perfil no LinkedIn<span class="oculto-visual"> (nova aba)</span></a></p></section>
+<section aria-labelledby="rod-mat"><h2 id="rod-mat">Sobre este material</h2><p>Apoio para quem já assistiu à aula de SSM. Caso, pessoas e unidade são fictícios, inspirados em contextos reais.</p><p>Não avalia feridas, não orienta tratamento e não substitui protocolos. Só o órgão competente declara infração.</p></section>
+<section aria-labelledby="rod-como"><h2 id="rod-como">Como foi feito</h2><p>Construído com a ajuda do Claude, inteligência artificial da Anthropic. A responsabilidade pelo conteúdo é do autor.</p><p>Versão para teste, dezembro de 2026.</p><p><a href="referencias.html">Referências</a><br><a href="sobre.html">Privacidade e acessibilidade</a></p></section>
+</div></footer>
+<div id="aviso" role="status" aria-live="polite"></div>
+<script src="estatico/referencias.js"></script>
+<script src="estatico/app.js"></script>
+</body>
+</html>
